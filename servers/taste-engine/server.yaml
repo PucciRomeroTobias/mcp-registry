@@ -1,0 +1,22 @@
+name: taste-engine
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: search
+  tags:
+    - search
+    - design
+    - branding
+    - remote
+about:
+  title: Taste Engine
+  description: Search websites, graphics, slides and app flows for design references, and extract brand systems
+  icon: https://www.google.com/s2/favicons?domain=tastelabs.com&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://mcp.tastelabs.com/mcp
+oauth:
+  - provider: taste-engine
+    secret: taste-engine.personal_access_token
+    env: TASTE_ENGINE_PERSONAL_ACCESS_TOKEN
