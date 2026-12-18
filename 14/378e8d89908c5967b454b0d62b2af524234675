@@ -1,0 +1,18 @@
+servers/taste-engine/readme.md
+  h_87a6a156cb4eb3 1
+servers/taste-engine/server.yaml
+  h_87a6a156cb4eb3 1-22
+servers/taste-engine/tools.json
+  h_87a6a156cb4eb3 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "14378e8d89908c5967b454b0d62b2af524234675",
+  "prompts": {},
+  "humans": {
+    "h_87a6a156cb4eb3": {
+      "author": "Tobias Pucci Romero <tobiaspucci@gmail.com>"
+    }
+  }
+}
